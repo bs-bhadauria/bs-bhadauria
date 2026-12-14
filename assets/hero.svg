@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Bhoopendra Singh Bhadauria — AI/ML and Agentic AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#232B35"/>
+      <stop offset="0.55" stop-color="#2C3540"/>
+      <stop offset="1" stop-color="#3A4656"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFD21F"/>
+      <stop offset="1" stop-color="#8DB9F0"/>
+    </linearGradient>
+    <style>
+      .name { font: 800 54px 'Segoe UI', Arial, sans-serif; fill: #DCE7F0; letter-spacing: .5px; }
+      .role { font: 600 25px 'Segoe UI', Arial, sans-serif; fill: #FFD21F; }
+      .sub  { font: 400 20px 'Segoe UI', Arial, sans-serif; fill: #A9BACB; }
+      .chip { font: 600 16px 'Segoe UI', Arial, sans-serif; fill: #DCE7F0; }
+      .wave { animation: drift 7s ease-in-out infinite alternate; }
+      .dot  { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes drift { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+      @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: .95; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <g fill="#DCE7F0">
+    <circle cx="90" cy="52" r="3" class="dot"/><circle cx="180" cy="34" r="2.4" class="dot"/>
+    <circle cx="1040" cy="48" r="3" class="dot"/><circle cx="1120" cy="92" r="2.4" class="dot"/>
+    <circle cx="960" cy="30" r="2" class="dot"/><circle cx="60" cy="120" r="2.2" class="dot"/>
+  </g>
+  <path class="wave" d="M-40 252 C 180 196, 340 292, 560 244 S 940 196, 1240 250 L1240 300 L-40 300 Z" fill="#8DB9F0" opacity="0.16"/>
+  <path class="wave" d="M-40 272 C 220 224, 420 300, 640 262 S 980 224, 1240 268 L1240 300 L-40 300 Z" fill="#FFD21F" opacity="0.14"/>
+  <rect x="64" y="58" width="72" height="7" rx="3.5" fill="url(#accent)"/>
+  <text x="64" y="132" class="name">Bhoopendra Singh Bhadauria</text>
+  <text x="66" y="176" class="role">AI/ML &amp; Agentic AI Engineer</text>
+  <text x="66" y="210" class="sub">GenAI · Quantum ML · Full-Stack Products · DevOps &amp; Cloud</text>
+  <g>
+    <rect x="66" y="230" width="196" height="34" rx="17" fill="none" stroke="#FFD21F" stroke-width="1.6"/>
+    <text x="164" y="253" text-anchor="middle" class="chip">4 live products</text>
+    <rect x="278" y="230" width="216" height="34" rx="17" fill="none" stroke="#8DB9F0" stroke-width="1.6"/>
+    <text x="386" y="253" text-anchor="middle" class="chip">Real users, real proof</text>
+    <rect x="510" y="230" width="230" height="34" rx="17" fill="none" stroke="#DCE7F0" stroke-width="1.4" opacity="0.9"/>
+    <text x="625" y="253" text-anchor="middle" class="chip">Entrepreneur &amp; builder</text>
+  </g>
+</svg>
