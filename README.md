@@ -46,17 +46,23 @@ AI/ML & Agentic AI Engineer | GenAI, Quantum ML, DevOps & Cloud Infrastructure
 
 ## Featured Projects
 
-### 🔹 Privacy-Preserving Federated Edge Intelligence
-Built an end-to-end federated learning pipeline for decentralized object detection using PyTorch, Flower, OpenCV, CUDA, and gRPC.
+### 🔹 [DesignOS](https://github.com/bs-bhadauria/DesignOS)
+Closed-loop LangGraph design pipeline with multi-LLM routing and security-hardened FastAPI/Next.js delivery.
 
-### 🔹 Kubernetes Monitoring & Alerting System
-Real-time Kubernetes observability solution using Prometheus, Grafana, and Slack-based alerting.
+### 🔹 [own-codex](https://github.com/bs-bhadauria/Own-Codex)
+Framework-free self-healing coding agent with episodic memory, guardrails and evals — 72 tests with a Pass@1/Pass@5 harness.
 
-### 🔹 AWS CI/CD Docker Jenkins Pipeline
-Automated Docker deployment workflow on AWS EC2 using Jenkins and Docker Hub.
+### 🔹 [QuantumForge](https://quantumforge-rho.vercel.app/)
+Live quantum platform with a sub-50ms Qiskit Aer engine, Q-DNA studio at 99.6% synthesizability, BB84 QKD at 11% QBER and LiH VQE at chemical accuracy.
 
-### 🔹 CodeSage AI Reviewer
-AI-powered developer tool for intelligent code analysis and improvement suggestions.
+### 🔹 [FedVision](https://fedvision-frontend.vercel.app/)
+Privacy-first federated edge-AI surveillance — models learn across edge nodes and the data never leaves the node.
+
+### 🔹 [PrintOS](https://print-os-customer-web.vercel.app/)
+Smart printing workflow product, live with 10 shops onboarded across Mathura, Bhind and campus.
+
+### 🔹 [CUHRider](https://cuhrider.vercel.app/)
+OTP-verified campus mobility platform connecting students with shared rides, campus autos and shuttles.
 
 ---
 
@@ -91,12 +97,12 @@ AI-powered developer tool for intelligent code analysis and improvement suggesti
 
 ## Career Interests
 
-- Edge AI Engineering
-- Federated Learning
-- AI Infrastructure
-- Distributed Systems
-- DevOps & Cloud Automation
-- Secure Intelligent Systems
+- GenAI & Agentic AI Engineering
+- AI/ML & Computer Vision
+- Quantum ML & Quantum Computing
+- Full-Stack Product Engineering
+- DevOps, Cloud & AI Infrastructure
+- Entrepreneurship & Product Building
 
 ---
 
