@@ -4,7 +4,7 @@ AI/ML & Agentic AI Engineer | GenAI, Quantum ML, DevOps & Cloud Infrastructure
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Edge+AI+Engineer;DevOps+%26+Cloud+Enthusiast;Federated+Learning+Explorer;Open+Source+Contributor;Cybersecurity+Learner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer;Agentic+AI+Developer;Quantum+ML+Explorer;DevOps+%26+Cloud+Engineer;Entrepreneur+%26+Product+Builder" />
 </p>
 
 ---
@@ -12,11 +12,11 @@ AI/ML & Agentic AI Engineer | GenAI, Quantum ML, DevOps & Cloud Infrastructure
 ## About Me
 
 - 🎓 Computer Science Engineering student at **Central University of Haryana**
-- 🤖 Passionate about **Edge AI, Federated Learning & Distributed Systems**
+- 🤖 Building **GenAI, Agentic AI & AI/ML systems** for real-world problems
+- ⚛️ Exploring **Quantum ML & quantum computing** through **QuantumForge**
 - ☁️ Expertise in **Cloud Infrastructure, Kubernetes & DevOps**
-- 🔐 Interested in **Cybersecurity & Secure AI Systems**
-- 🛠️ Building real-world AI & automation projects
-- 🌱 Currently learning **Advanced AI Infrastructure & Agentic Systems**
+- 🚀 Entrepreneur building live products — **FedVision, PrintOS, CUHRider & QuantumForge**
+- 🌱 Currently exploring **advanced AI infrastructure & quantum algorithms**
 
 ---
 
