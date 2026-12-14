@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Bhoopendra Singh Bhadauria</h1>
 <h3 align="center">
-Edge AI & DevOps Enthusiast | Building Scalable AI Systems, Cloud Infrastructure & Open Source Projects
+AI/ML & Agentic AI Engineer | GenAI, Quantum ML, DevOps & Cloud Infrastructure
 </h3>
 
 <p align="center">
@@ -13,7 +13,7 @@ Edge AI & DevOps Enthusiast | Building Scalable AI Systems, Cloud Infrastructure
 
 - 🎓 Computer Science Engineering student at **Central University of Haryana**
 - 🤖 Passionate about **Edge AI, Federated Learning & Distributed Systems**
-- ☁️ Expetise in **Cloud Infrastructure, Kubernetes & DevOps**
+- ☁️ Expertise in **Cloud Infrastructure, Kubernetes & DevOps**
 - 🔐 Interested in **Cybersecurity & Secure AI Systems**
 - 🛠️ Building real-world AI & automation projects
 - 🌱 Currently learning **Advanced AI Infrastructure & Agentic Systems**
